@@ -1,0 +1,27 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 18 Mar 2026, 8:23:47 pm
+    Author     : vinit
+*/
+body{
+    background-color: lightsteelblue;
+}
+form{
+    padding: 5%;
+}
+.format-main{
+    height: 400px;
+    width: 350px;
+    background-color: purple;
+    color: whitesmoke;
+    text-align: center;
+    padding: 25px;
+}
+#div1, #div2, #div3, #div4{
+    padding: 20px;
+    font-size: 25px;
+}
+

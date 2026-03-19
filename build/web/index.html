@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Login page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="main.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <form action="User Page.jsp" method="post">
+            <center>
+            <div class="format-main"><!-- comment -->
+                <h1>Login Form</h1><!-- comment --><br><!-- comment -->
+                <div id="div1">
+                Username <input type="text" name="username" required><br><!-- comment -->
+                </div>
+                <div id="div2">
+                Password <input type="password" name="pass" required><br><!-- comment -->
+                
+                </div>
+                <div id="div3">
+                <input type="submit" name="login" value="login">
+                <input type="button" name="forget" value="Forget Password" onclick="window.location.href='forget.html'">
+                <br> <pre>OR</pre> 
+                <input type="button" name="signup" value="Register Now" onclick="window.location.href='signup.jsp'">
+                </div>
+            </div></center>
+        </form>
+    </body>
+</html>
